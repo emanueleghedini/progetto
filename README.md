@@ -1,3 +1,3 @@
 # progetto
 
-esempio di repository
+esempio di repository per il corso di digitaliztion
